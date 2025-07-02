@@ -1,1 +1,1 @@
-Welcome to the wavetable wiki!
+_Wavetable_ é um clone do [Wavetable do Ableton Live](https://www.ableton.com/en/live-manual/12/live-instrument-reference/#wavetable).
